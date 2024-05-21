@@ -1,1 +1,1 @@
-sa=i&url=https%3A%2F%2Fwww.sgclark.com%2Fwallpapers%2Fncaa_maryland_terrapin%2F&psig=AOvVaw138BxY0f9cYLiwDnnpffhE&ust=1716412839929000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCLjai6HWn4YDFQAAAAAdAAAAABAE)
+![image](https://www.sgclark.com/blog/wp-content/uploads/2017/10/ncaa_maryland_terrapin.png)
