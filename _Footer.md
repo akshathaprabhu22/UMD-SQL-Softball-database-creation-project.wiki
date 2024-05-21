@@ -1,1 +1,0 @@
-![image](https://www.sgclark.com/blog/wp-content/uploads/2017/10/ncaa_maryland_terrapin.png)
